@@ -21,14 +21,14 @@ The protocol between the modules in Caia is explained here. Every command (excep
 | - | - | - | - | - |
 | `I lock` | Manager (M) | Caia (I) | The manager asks Caia to lock. | `lock_ok` |
 | `I unlock` | Manager (M) | Caia (I) | The manager asks Caia to unlock. | None |
-| `I cpu_speed <gamepc> [<mypc>]` | Manager (M) | Caia (I) | ... | None |
-| `I number_players <number>` | Manager (M) | Caia (I) | ... | None |
-| `I player <number> <name> <time> [<log>]` | Manager (M) | Caia (I) | ... | None |
-| `I start <number> [<err_time>]` | Manager (M) | Caia (I) | ... | ... |
-| `I referee <name> [<log>]` | Manager (M) | Caia (I) | ... | ... |
-| `I kill <number>` | Manager (M) | Caia (I) | ... | None |
-| `I kill_referee` | Manager (M) | Caia (I) | ... | None |
-| `I stop_caiaio` | Manager (M) | Caia (I) | ... | None |
+| `I cpu_speed <gamepc> [<mypc>]` | Manager (M) | Caia (I) | The manager tells Caia about some CPU info. | None |
+| `I number_players <number>` | Manager (M) | Caia (I) | The manager tells Caia how many players there in a game. | None |
+| `I player <number> <name> <time> [<log>]` | Manager (M) | Caia (I) | The manager tells Caia the name of the player executable. | None |
+| `I start <number> [<err_time>]` | Manager (M) | Caia (I) | The manager tells Caia to start the game. | ... |
+| `I referee <name> [<log>]` | Manager (M) | Caia (I) | The manager tells Caia the name of the referee executable. | ... |
+| `I kill <number>` | Manager (M) | Caia (I) | The manager tells Caia to kill a player. | None |
+| `I kill_referee` | Manager (M) | Caia (I) | The manager tells Caia to kill the referee. | None |
+| `I stop_caiaio` | Manager (M) | Caia (I) | The manager tells Caia to stop itself. | None |
 
 ## Between Caia (I) and Referee (R)
 
