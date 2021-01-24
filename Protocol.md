@@ -1,4 +1,3 @@
-# Protocol
 The protocol between the modules in Caia is explained here. Every command (except for the player moves) begins with a single character indicating the final destination of the command.
 
 | Character | Name | Extra |
